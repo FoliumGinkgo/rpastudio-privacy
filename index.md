@@ -7,7 +7,7 @@ lang: zh-CN
 
 适用版本：Microsoft Edge 扩展 1.2.4
 
-发布者：Liu Jian
+发布者：Mr.Liu
 
 生效日期：2026 年 12 月 1 日
 
